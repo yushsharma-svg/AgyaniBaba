@@ -221,3 +221,19 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Agyani Baba Studio - NEVER commit credentials, OAuth tokens or private media
+client_secret*.json
+client_secrets*.json
+credentials*.json
+*token*.json
+*.pem
+*.key
+.private/
+secrets/
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.avi
+*.m4v
